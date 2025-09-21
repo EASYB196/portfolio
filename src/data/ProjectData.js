@@ -1,8 +1,8 @@
 import image1 from "../images/food.png";
 import image2 from "../images/portfolio.png";
-import image3 from "../images/portfolio.png";
-import image4 from "../images/image.png";
-import image5 from "../images/portfolio.png";
+import image3 from "../images/image.png";
+import image4 from "../images/ID Card.png";
+import image5 from "../images/Car Catalog.png";
 
 
 export const ProjectData = [
